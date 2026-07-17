@@ -1,0 +1,13 @@
+====== FRONT DESK OS - REPORT ======
+Total Visitors    : 0
+Total Appointments: 6
+
+--- VISITOR DETAILS ---
+
+--- APPOINTMENT DETAILS ---
+Slot 1 | Mudassir Ali | 15-Jun-2026 09:00 AM | Booked by: -
+Slot 2 | Mudasir Ali | 16-Jun-2026 11:00 AM | Booked by: -
+Slot 3 | Mansoor Ahmed | 15-Jun-2026 10:00 AM | Booked by: -
+Slot 4 | Mansoor Ahmed | 16-Jun-2026 02:00 PM | Booked by: -
+Slot 5 | Beenish Ahmed | 15-Jun-2026 09:00 AM | Booked by: -
+Slot 6 | Beenish Ahmed | 16-Jun-2026 12:00 PM | Booked by: -
